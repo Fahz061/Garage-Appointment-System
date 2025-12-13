@@ -2,7 +2,7 @@
 
 ## Team Members
 - Fahad Malik (2056634)
-- Jacob Magera (Student ID)
+- Jacob Magera (6260999)
 
 ## Project Description
 This project is a simple appointment management system for a local auto garage.  
