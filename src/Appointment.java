@@ -1,5 +1,4 @@
 public class Appointment {
-
     private int id;
     private int customerId;
     private int employeeId;
@@ -8,13 +7,12 @@ public class Appointment {
     private String time;
     private String status;
 
-    // Empty constructor (needed for JDBC and flexibility)
     public Appointment() {
     }
 
-    // Constructor used when reading from database
+    // Full constructor (when reading from DB)
     public Appointment(int id, int customerId, int employeeId, int serviceId,
-                       String date, String time, String status) {
+            String date, String time, String status) {
         this.id = id;
         this.customerId = customerId;
         this.employeeId = employeeId;
@@ -24,9 +22,9 @@ public class Appointment {
         this.status = status;
     }
 
-    // Constructor used when creating a new appointment
+    // Simplified constructor (for new appointments before assigning ID)
     public Appointment(int customerId, int employeeId, int serviceId,
-                       String date, String time, String status) {
+            String date, String time, String status) {
         this.customerId = customerId;
         this.employeeId = employeeId;
         this.serviceId = serviceId;
@@ -36,7 +34,6 @@ public class Appointment {
     }
 
     // Getters and Setters
-
     public int getId() {
         return id;
     }
