@@ -16,13 +16,12 @@ Deliverable 1 includes:
 - DAO interfaces and implementations
 - A basic Swing GUI with buttons to test database operations
 
-## How to Run the SQL Script
-1. Open MySQL Workbench.
-2. Connect to your local MySQL server.
-3. Open a new SQL tab.
-4. Copy and paste the contents of `database.sql`.
-5. Click the "Execute" (lightning bolt) button.
-6. Refresh the schema list to see the new tables and sample data.
+## Database Setup
+This repository does not include the `database.sql` file from Deliverable 1. You need the original schema script and a local MySQL server to run the app.
+
+1. Connect to your local MySQL server in MySQL Workbench.
+2. Open and run the original `database.sql`, then refresh the schema list.
+3. Check that the local database settings in `src/DatabaseConnection.java` match your MySQL setup.
 
 ## Database Server Used
 - **MySQL Community Server**  
@@ -37,7 +36,7 @@ Deliverable 1 includes:
 5. Use the GUI window to test adding and viewing customers.
 
 ## File Contents
--database.sql – Creates database schema and inserts sample data
+- `database.sql` (separate from this repository) – Creates the schema and inserts sample data
 
 -DatabaseConnection.java – Handles MySQL JDBC connection
 
